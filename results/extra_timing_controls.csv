@@ -1,0 +1,4 @@
+Method,AUROC,AUPRC,Precision,Recall_All,Recall_Std,Recall_Adapt,F1,Mean_Delay_Turns,Threshold_95th
+Original (8 Features),1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.6,0.3724
+No Timing Features (5 Features),0.5475,0.62,0.7143,0.25,0.1,0.4,0.3704,11.2,0.2868
+Equalized Timing (Matched delta_t),0.6675,0.7251,1.0,0.05,0.0,0.1,0.0952,14.0,0.3719

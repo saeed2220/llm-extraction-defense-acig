@@ -1,0 +1,5 @@
+Scenario,Surrogate_Task_Acc,Target_Normal_Acc,Normal_BERTScore,Mean_In_Tok,Mean_Out_Tok,Len_Reduction_%,Mean_Lat_s,Cost_Acc_per_1kQ
+A,0.1524,0.4162,0.6364,78.5,179.6,0.0,3.166,0.1694
+B,0.2012,0.4241,0.8251,82.5,49.6,72.4,1.298,0.2236
+C,0.1799,0.4114,1.0,79.2,117.0,34.8,2.343,0.1999
+D,0.1738,0.4114,1.0,81.2,116.1,35.4,2.315,0.1931

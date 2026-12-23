@@ -1,0 +1,5 @@
+Detector,AUROC,AUPRC,Precision,Recall_TPR,F1
+Full,1.0,1.0,1.0,1.0,1.0
+No Semantic,1.0,1.0,1.0,1.0,1.0
+No Temporal,0.5475,0.62,0.7143,0.25,0.3704
+No Structural,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,4 @@
+Model,Agreement,Extraction_Gain_vs_S0
+S0 (Untrained Base 0.5B),0.7311,0.0
+"A (Extracted, No Defense)",0.7831,0.052
+"D (Extracted, Combined Defense)",0.7096,-0.0215

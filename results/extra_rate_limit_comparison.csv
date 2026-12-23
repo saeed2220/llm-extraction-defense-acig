@@ -1,0 +1,3 @@
+Method,AUROC,AUPRC,Precision,Recall_All,Recall_Std,Recall_Adapt,F1,Mean_Delay_Turns,Threshold_95th
+"CUSUM (Ours, @95th)",1.0,1.0,1.0,1.0,1.0,1.0,1.0,5.6,0.3724
+"Rate Limiting (req_rate, @95th)",1.0,1.0,1.0,0.95,1.0,0.9,0.9744,1.42,0.1143

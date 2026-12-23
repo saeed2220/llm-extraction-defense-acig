@@ -1,0 +1,5 @@
+Scenario,Label,Surrogate_Agreement,DER_%,Utility_Preservation,Mean_Out_Tokens,P95_Latency_s
+A,No Defense,0.7831,0.0,0.0956,179.6,3.359
+B,Static Defense,0.7136,8.87,0.7768,49.6,1.502
+C,Detection-Based,0.6788,13.33,1.0,117.0,3.355
+D,Combined Adaptive (Ours),0.7096,9.38,1.0,116.1,3.349

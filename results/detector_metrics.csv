@@ -1,0 +1,4 @@
+Detector,AUROC,AUPRC,Precision,Recall_TPR,F1
+CUSUM (@FPR~5%),1.0,1.0,1.0,1.0,1.0
+CUSUM (@FPR~1%),1.0,1.0,1.0,1.0,1.0
+MeanAgg (@FPR~5%),0.8825,0.9174,1.0,0.7,0.8235

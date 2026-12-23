@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-18T19:55:28.217194",
+  "run_mode": "FULL",
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "seed": 42
+}
